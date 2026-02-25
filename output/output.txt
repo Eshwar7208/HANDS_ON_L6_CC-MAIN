@@ -1,0 +1,398 @@
+--- Task 1: User Favorite Genres ---
+  user_id      genre  total_duration
+   user_1        Pop             730
+  user_10        Pop             661
+ user_100       Jazz             731
+  user_11    Hip-Hop             711
+  user_12       Jazz            1366
+  user_13       Rock             842
+  user_14    Hip-Hop             472
+  user_15       Rock             605
+  user_16    Hip-Hop             861
+  user_17  Classical             815
+  user_18       Rock             949
+  user_19       Rock             314
+   user_2       Rock             560
+  user_20       Jazz             630
+  user_21       Jazz             706
+  user_22       Jazz             534
+  user_23       Rock             919
+  user_24  Classical             522
+  user_25    Hip-Hop             628
+  user_26    Hip-Hop             270
+  user_27  Classical             587
+  user_28  Classical             766
+  user_29        Pop             575
+   user_3       Jazz             517
+  user_30  Classical             561
+  user_31       Rock             524
+  user_32  Classical            1149
+  user_33  Classical             482
+  user_34       Rock             258
+  user_35  Classical             616
+  user_36       Jazz             674
+  user_37       Rock             988
+  user_38       Rock             806
+  user_39    Hip-Hop             732
+   user_4  Classical             973
+  user_40       Jazz             679
+  user_41  Classical             632
+  user_42       Jazz             472
+  user_43       Rock             646
+  user_44    Hip-Hop             710
+  user_45       Jazz             284
+  user_46       Rock             269
+  user_47       Rock             746
+  user_48        Pop             728
+  user_49    Hip-Hop             763
+   user_5       Rock             407
+  user_50       Rock             622
+  user_51  Classical             590
+  user_52  Classical             782
+  user_53  Classical             351
+  user_54  Classical             670
+  user_55  Classical             486
+  user_55       Jazz             486
+  user_56       Rock             611
+  user_57       Jazz             905
+  user_58       Rock             936
+  user_59  Classical             860
+   user_6    Hip-Hop             952
+  user_60    Hip-Hop             631
+  user_61       Rock             420
+  user_62       Jazz             483
+  user_63       Jazz             690
+  user_64       Jazz             853
+  user_65  Classical             579
+  user_66    Hip-Hop             710
+  user_67       Rock             385
+  user_68  Classical             937
+  user_69  Classical            1232
+   user_7  Classical             283
+  user_70    Hip-Hop             813
+  user_71  Classical             772
+  user_72    Hip-Hop            1218
+  user_73  Classical             770
+  user_74       Rock            1104
+  user_75       Jazz             718
+  user_76       Jazz             565
+  user_77  Classical             595
+  user_78       Jazz             671
+  user_79  Classical             511
+   user_8       Jazz             811
+  user_80       Jazz             576
+  user_81       Jazz             803
+  user_82  Classical             936
+  user_83       Rock             931
+  user_84       Jazz             938
+  user_85        Pop            1056
+  user_86       Jazz             723
+  user_87  Classical             780
+  user_88    Hip-Hop             916
+  user_89       Rock             508
+   user_9  Classical             382
+  user_90        Pop             722
+  user_91    Hip-Hop             445
+  user_92    Hip-Hop             750
+  user_93       Rock             240
+  user_94    Hip-Hop             926
+  user_95       Jazz             345
+  user_96  Classical             596
+  user_97       Rock             821
+  user_98    Hip-Hop            1146
+  user_99       Rock            1289
+
+--- Task 2: Average Listen Time per User ---
+  user_id  avg_listen_time_sec
+  user_58           205.454545
+  user_94           178.250000
+  user_73           146.400000
+  user_85           209.923077
+  user_14           133.083333
+  user_56           202.375000
+  user_22           149.454545
+  user_68           161.000000
+  user_86           168.583333
+  user_97           139.125000
+  user_65           155.272727
+  user_47           173.500000
+  user_66           175.888889
+  user_21           189.500000
+  user_19           128.571429
+  user_31           175.700000
+  user_18           199.833333
+  user_75           207.000000
+  user_13           191.916667
+  user_39           176.800000
+  user_51           156.888889
+   user_7           160.600000
+  user_95           171.333333
+  user_52           179.111111
+  user_81           158.636364
+   user_5           150.800000
+   user_9           132.545455
+  user_20           133.583333
+  user_71           177.937500
+  user_83           187.928571
+  user_64           190.500000
+  user_45           121.250000
+  user_93           141.200000
+  user_72           178.222222
+  user_48           156.181818
+   user_4           209.375000
+  user_46            98.200000
+   user_1           194.583333
+  user_10           167.714286
+  user_28           172.833333
+  user_12           164.111111
+  user_32           159.071429
+  user_62           137.333333
+  user_82           150.083333
+  user_79           171.875000
+  user_53           123.666667
+  user_43           206.333333
+  user_40           187.125000
+  user_50           204.125000
+  user_41           138.272727
+  user_49           219.111111
+  user_11           168.090909
+  user_59           152.882353
+  user_35           182.250000
+  user_67           148.000000
+  user_90           144.916667
+  user_99           164.428571
+  user_27           168.555556
+  user_57           202.636364
+  user_98           188.750000
+  user_44           183.666667
+  user_96           177.000000
+  user_17           210.272727
+  user_38           157.363636
+  user_26           108.400000
+  user_16           225.000000
+ user_100           203.444444
+  user_33           182.000000
+  user_42           190.888889
+  user_15           142.636364
+  user_91           164.600000
+  user_34           167.000000
+   user_8           145.750000
+  user_88           143.636364
+  user_92           168.461538
+  user_60           184.600000
+  user_78           161.777778
+   user_6           160.266667
+  user_76           157.800000
+  user_54           173.363636
+  user_87           150.200000
+   user_2           152.800000
+  user_55           131.666667
+  user_25           166.600000
+  user_69           205.000000
+  user_24           254.000000
+  user_37           198.888889
+  user_84           141.333333
+  user_89           137.444444
+  user_74           188.500000
+  user_80           194.333333
+   user_3           143.800000
+  user_61           129.714286
+  user_29           169.909091
+  user_70           236.777778
+  user_36           145.100000
+  user_23           155.062500
+  user_77           163.222222
+  user_63           163.375000
+  user_30           135.166667
+
+--- Task 3: Top 10 Users by Genre Loyalty Score ---
+  user_id      genre  loyalty_score
+  user_75       Jazz          86.71
+  user_39    Hip-Hop          82.81
+  user_28  Classical          73.87
+  user_68  Classical          72.75
+  user_30  Classical          69.17
+  user_96  Classical          67.34
+  user_74       Rock          58.57
+  user_45       Jazz          58.56
+   user_4  Classical          58.09
+  user_88    Hip-Hop          57.97
+  user_10        Pop          56.30
+  user_99       Rock          55.99
+  user_37       Rock          55.20
+  user_46       Rock          54.79
+  user_33  Classical          52.97
+  user_63       Jazz          52.79
+  user_73  Classical          52.60
+  user_82  Classical          51.97
+  user_32  Classical          51.59
+  user_98    Hip-Hop          50.60
+  user_26    Hip-Hop          49.82
+  user_80       Jazz          49.40
+  user_52  Classical          48.51
+  user_16    Hip-Hop          47.83
+  user_38       Rock          46.56
+  user_36       Jazz          46.45
+   user_8       Jazz          46.37
+  user_61       Rock          46.26
+  user_12       Jazz          46.24
+  user_69  Classical          46.23
+  user_78       Jazz          46.09
+  user_81       Jazz          46.02
+  user_40       Jazz          45.36
+  user_66    Hip-Hop          44.85
+  user_84       Jazz          44.25
+  user_67       Rock          43.36
+  user_94    Hip-Hop          43.29
+  user_44    Hip-Hop          42.95
+  user_48        Pop          42.37
+  user_35  Classical          42.25
+  user_51  Classical          41.78
+  user_41  Classical          41.55
+  user_90        Pop          41.52
+  user_58       Rock          41.42
+  user_89       Rock          41.07
+  user_55  Classical          41.01
+  user_55       Jazz          41.01
+  user_57       Jazz          40.60
+  user_77  Classical          40.50
+ user_100       Jazz          39.92
+   user_6    Hip-Hop          39.60
+  user_18       Rock          39.57
+  user_20       Jazz          39.30
+  user_62       Jazz          39.08
+  user_85        Pop          38.70
+  user_27  Classical          38.69
+  user_49    Hip-Hop          38.69
+  user_15       Rock          38.56
+  user_11    Hip-Hop          38.45
+  user_70    Hip-Hop          38.15
+  user_50       Rock          38.09
+  user_72    Hip-Hop          37.97
+  user_56       Rock          37.74
+  user_25    Hip-Hop          37.70
+  user_64       Jazz          37.31
+  user_79  Classical          37.16
+  user_23       Rock          37.04
+  user_97       Rock          36.88
+   user_2       Rock          36.65
+  user_13       Rock          36.56
+   user_3       Jazz          35.95
+  user_47       Rock          35.83
+  user_76       Jazz          35.80
+  user_86       Jazz          35.74
+  user_83       Rock          35.39
+  user_17  Classical          35.24
+   user_7  Classical          35.24
+  user_54  Classical          35.13
+  user_19       Rock          34.89
+  user_43       Rock          34.79
+  user_87  Classical          34.62
+  user_24  Classical          34.25
+  user_92    Hip-Hop          34.25
+  user_60    Hip-Hop          34.18
+  user_93       Rock          33.99
+  user_65  Classical          33.90
+  user_95       Jazz          33.56
+  user_59  Classical          33.09
+  user_22       Jazz          32.48
+  user_53  Classical          31.54
+   user_1        Pop          31.26
+  user_21       Jazz          31.05
+  user_34       Rock          30.90
+  user_29        Pop          30.77
+  user_31       Rock          29.82
+  user_14    Hip-Hop          29.56
+  user_42       Jazz          27.47
+  user_71  Classical          27.12
+  user_91    Hip-Hop          27.04
+   user_5       Rock          26.99
+   user_9  Classical          26.20
+
+--- Task 4: Users listening between 12 AM and 5 AM ---
+  user_id
+  user_58
+  user_94
+  user_14
+  user_56
+  user_22
+  user_68
+  user_86
+  user_97
+  user_65
+  user_47
+  user_66
+  user_21
+  user_19
+  user_18
+  user_13
+  user_51
+   user_7
+  user_95
+  user_52
+   user_5
+   user_9
+  user_20
+  user_83
+  user_71
+  user_64
+  user_93
+  user_72
+   user_4
+  user_48
+   user_1
+  user_10
+  user_28
+  user_12
+  user_32
+  user_62
+  user_82
+  user_53
+  user_43
+  user_50
+  user_40
+  user_41
+  user_11
+  user_59
+  user_35
+  user_90
+  user_99
+  user_27
+  user_98
+  user_44
+  user_96
+  user_17
+  user_26
+  user_38
+  user_16
+ user_100
+  user_42
+  user_15
+  user_91
+  user_34
+   user_8
+  user_88
+  user_92
+  user_60
+  user_78
+   user_6
+  user_76
+  user_54
+  user_87
+   user_2
+  user_55
+  user_24
+  user_69
+  user_37
+  user_84
+  user_89
+  user_74
+   user_3
+  user_61
+  user_29
+  user_70
+  user_36
+  user_23
+  user_63
+  user_77
+  user_30
